@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: FarmerJohnLYH.ImeSolo
+PackageVersion: 1.7.0
+PackageLocale: en-US
+Publisher: FarmerJohnLYH
+PublisherUrl: https://github.com/FarmerJohnLYH
+PublisherSupportUrl: https://github.com/FarmerJohnLYH/ImeSolo-Glass/issues
+PrivacyUrl: https://github.com/FarmerJohnLYH/ImeSolo-Glass/blob/d9acda9978a0f0c8c4abfba4959b3b2fdc810da5/PRIVACY.md
+PackageName: ImeSolo
+PackageUrl: https://github.com/FarmerJohnLYH/ImeSolo-Glass
+License: Proprietary
+LicenseUrl: https://github.com/FarmerJohnLYH/ImeSolo-Glass/blob/d9acda9978a0f0c8c4abfba4959b3b2fdc810da5/BINARY-LICENSE.md
+ShortDescription: Offline dictation for Windows with a global hotkey, incremental text input and optional local AI text cleanup.
+ReleaseNotesUrl: https://github.com/FarmerJohnLYH/ImeSolo-Glass/releases/tag/v1.7.0
+ManifestType: locale
+ManifestVersion: 1.28.0
